@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INK SOUL — Estudio de Tatuajes</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">INK<span>SOUL</span></div>
+  <div class="nav-links">
+    <a onclick="goTo('estilos')">Estilos</a>
+    <a onclick="goTo('artistas')">Artistas</a>
+    <a onclick="goTo('cita')">Reservar</a>
+  </div>
+  <button class="nav-cta" onclick="goTo('cita')">Reservar cita</button>
+  <button class="hamburger" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a onclick="goTo('estilos');toggleMenu()">Estilos</a>
+  <a onclick="goTo('artistas');toggleMenu()">Artistas</a>
+  <a onclick="goTo('cita');toggleMenu()">Reservar</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-img"><img src="img/hero.jpg" alt="Ink Soul"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">Estudio de Tatuajes · Benidorm</p>
+    <h1 class="hero-h1">TU PIEL,<br><span class="outline">NUESTRA OBRA.</span></h1>
+    <p class="hero-desc">Arte permanente hecho con pasión. Todos los estilos, artistas especializados y un entorno seguro e higiénico.</p>
+    <div class="hero-btns">
+      <button class="btn-white" onclick="goTo('cita')">Reservar cita</button>
+      <button class="btn-ghost" onclick="goTo('estilos')">Ver portfolio</button>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-num">+5.000</div><div class="hs-label">Tatuajes realizados</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">8</div><div class="hs-label">Años en Benidorm</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">2</div><div class="hs-label">Artistas especialistas</div></div>
+  </div>
+</section>
+
+<section class="estilos" id="estilos">
+  <div class="sec-header">
+    <div><p class="sec-tag">Nuestro trabajo</p><h2 class="sec-title">ESTILOS</h2></div>
+    <p class="sec-note">Presupuesto gratuito sin compromiso.</p>
+  </div>
+  <div class="grid-estilos">
+    <div class="es-card tall">
+      <img src="img/tatu1.jpg" alt="Blackwork">
+      <div class="es-overlay"><span class="es-name">BLACKWORK</span></div>
+    </div>
+    <div class="es-card">
+      <img src="img/tatu2.jpg" alt="Acuarela">
+      <div class="es-overlay"><span class="es-name">ACUARELA</span></div>
+    </div>
+    <div class="es-card">
+      <img src="img/tatu3.jpg" alt="Minimalista">
+      <div class="es-overlay"><span class="es-name">MINIMALISTA</span></div>
+    </div>
+    <div class="es-card tall">
+      <img src="img/tatu4.jpg" alt="Japonés">
+      <div class="es-overlay"><span class="es-name">JAPONÉS</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="artistas" id="artistas">
+  <p class="sec-tag">Quiénes somos</p>
+  <h2 class="sec-title">NUESTROS ARTISTAS</h2>
+  <div class="art-grid">
+    <div class="art-card">
+      <div class="art-img"><img src="img/artista1.jpg" alt="Diego"></div>
+      <div class="art-info">
+        <div class="art-name">DIEGO BLACK</div>
+        <div class="art-role">Fundador · Blackwork & Japonés</div>
+        <div class="art-bio">12 años tatuando. Especialista en blackwork, japonés tradicional y grandes composiciones. Ha trabajado en Londres y Berlín.</div>
+        <div class="art-estilos">
+          <span>Blackwork</span><span>Japonés</span><span>Neotradicional</span>
+        </div>
+      </div>
+    </div>
+    <div class="art-card">
+      <div class="art-img"><img src="img/artista2.jpg" alt="Luna"></div>
+      <div class="art-info">
+        <div class="art-name">LUNA VEGA</div>
+        <div class="art-role">Artista · Acuarela & Minimalista</div>
+        <div class="art-bio">8 años de experiencia. Especialista en tatuajes de acuarela, fine line y diseños minimalistas con toque femenino.</div>
+        <div class="art-estilos">
+          <span>Acuarela</span><span>Fine Line</span><span>Minimalista</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="info-strip">
+  <div class="strip-item"><span>⚕️</span><div><strong>HIGIENE CERTIFICADA</strong><p>Material desechable y esterilizado</p></div></div>
+  <div class="strip-item"><span>🎨</span><div><strong>DISEÑO PERSONALIZADO</strong><p>Cada tatuaje es único y exclusivo</p></div></div>
+  <div class="strip-item"><span>💬</span><div><strong>CONSULTA GRATUITA</strong><p>Presupuesto sin compromiso</p></div></div>
+  <div class="strip-item"><span>🏆</span><div><strong>+5.000 TATUAJES</strong><p>8 años de experiencia en Benidorm</p></div></div>
+</section>
+
+<section class="cita" id="cita">
+  <div class="cita-inner">
+    <div class="sec-header">
+      <div><p class="sec-tag">¿Listo para tatuarte?</p><h2 class="sec-title">RESERVA TU CITA</h2></div>
+      <p class="sec-note">Respondemos en menos de 24 horas.</p>
+    </div>
+    <div class="form-grid">
+      <div class="fg"><label>Nombre</label><input type="text" id="res-nombre" placeholder="Tu nombre completo"></div>
+      <div class="fg"><label>Teléfono</label><input type="tel" id="res-tel" placeholder="+34 600 000 000"></div>
+      <div class="fg"><label>Artista</label>
+        <select><option>Diego Black</option><option>Luna Vega</option><option>Sin preferencia</option></select>
+      </div>
+      <div class="fg"><label>Estilo</label>
+        <select><option>Blackwork</option><option>Japonés</option><option>Acuarela</option><option>Fine Line / Minimalista</option><option>Neotradicional</option><option>Otro</option></select>
+      </div>
+      <div class="fg"><label>Zona del cuerpo</label><input type="text" placeholder="Ej: brazo, espalda, pierna..."></div>
+      <div class="fg"><label>Fecha preferida</label><input type="date" id="res-fecha"></div>
+      <div class="fg full"><label>Descripción de tu idea</label><textarea placeholder="Cuéntanos tu idea, tamaño aproximado y referencias que tengas..."></textarea></div>
+      <div class="fg full" style="padding:0;">
+        <button class="btn-submit" onclick="enviarCita()">RESERVAR CITA →</button>
+        <div class="success-msg" id="success-msg">✓ SOLICITUD RECIBIDA — TE RESPONDEMOS EN MENOS DE 24 HORAS</div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="ci"><div class="ci-dot"></div><div><h4>Dirección</h4><p>Calle Gambo 5, Benidorm<br>03503, Alicante</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>Horario</h4><p>Lun–Sáb: 11:00–21:00<br>Domingo: cerrado</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>WhatsApp</h4><p>+34 965 777 888</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>Instagram</h4><p>@inksoul_benidorm</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2025 <span>INK SOUL</span> Estudio de Tatuajes · Benidorm · Todos los derechos reservados</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
